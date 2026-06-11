@@ -1,5 +1,4 @@
 # CICI142-LogAnalyzer
-# CSCI142-IP-Log-Analyzer
 
 ## Overview
 
